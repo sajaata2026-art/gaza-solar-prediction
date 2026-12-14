@@ -218,7 +218,8 @@ def main() -> None:
     parser.add_argument("--top-hours", type=int, default=4, help="best hours per day to recommend")
     parser.add_argument("--demo", action="store_true", help="use synthetic data (no internet)")
     parser.add_argument("--out-dir", default=".", help="folder for output files")
-    args = parser.parse_args()
+    # parse_known_args ignores extra arguments injected by Jupyter/Colab (e.g. -f kernel.json)
+    args, _ = parser.parse_known_args()
 
     os.makedirs(args.out_dir, exist_ok=True)
 
