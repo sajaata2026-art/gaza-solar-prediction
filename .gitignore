@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.idea/
+.vscode/
+# generated outputs
+gaza_strip_weather.csv
+solar_prediction_results.csv
+solar_forecast.png
+results/
